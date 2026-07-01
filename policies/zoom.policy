@@ -1,0 +1,9 @@
+NAME=Zoom remnants
+DESCRIPTION=Find common Zoom, zoom.us, and us.zoom bundle-id remnants.
+TARGET=zoom|zoom\.us|us\.zoom|ZoomOpener
+USE_REGEX=true
+MAX_DEPTH=6
+DEEP=false
+INCLUDE_SYSTEM=false
+CONTENT_SCAN=true
+DELETE_MODE=trash

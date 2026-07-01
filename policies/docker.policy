@@ -1,0 +1,11 @@
+NAME=Docker Desktop remnants
+DESCRIPTION=Find common Docker Desktop user-level remnants while avoiding broad container data roots by default.
+TARGET=docker|com\.docker|Docker Desktop
+USE_REGEX=true
+MAX_DEPTH=6
+DEEP=false
+INCLUDE_SYSTEM=false
+CONTENT_SCAN=true
+DELETE_MODE=trash
+EXCLUDE=$HOME/Library/Containers/com.docker.docker/Data/vms
+EXCLUDE=$HOME/Library/Containers/com.docker.docker/Data/docker.raw

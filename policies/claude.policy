@@ -1,0 +1,12 @@
+# macOS App Remnant Cleaner enterprise policy
+NAME=Claude / Anthropic remnants
+DESCRIPTION=Find common Claude, Claude Code, Anthropic, and bundle-id remnants.
+TARGET=claude|anthropic|com\.anthropic|claude-code|Claude Code
+USE_REGEX=true
+MAX_DEPTH=6
+DEEP=false
+INCLUDE_SYSTEM=false
+CONTENT_SCAN=true
+DELETE_MODE=trash
+EXCLUDE=/opt/homebrew/Cellar
+EXCLUDE=/usr/local/Cellar

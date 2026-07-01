@@ -1,0 +1,14 @@
+# Copy this file and change TARGET / EXCLUDE lines for your organization.
+NAME=Example enterprise policy
+DESCRIPTION=Template showing all supported policy keys.
+TARGET=example-app|com\.company\.example
+USE_REGEX=true
+MAX_DEPTH=5
+DEEP=false
+INCLUDE_SYSTEM=false
+CONTENT_SCAN=true
+FORCE_SHORT_NAME=false
+DELETE_MODE=trash
+# ROOT=/custom/search/root
+# ONLY_ROOT=/fixture/or/scoped/root
+# EXCLUDE=/path/to/exclude
